@@ -259,4 +259,6 @@ RMSE: 8.2, MAE: 6.1, MAPE: 12.1%, R²: 0.45
 **TensorFlow:** 2.13+  
 **Streamlit:** 1.28+  
 
+Last updated: 2026-11-30
+
 **Happy predicting!** 📈✨
