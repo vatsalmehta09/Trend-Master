@@ -2,7 +2,7 @@ name: Update README date
 
 on:
   schedule:
-    - cron: '0 3 * * *'   # 08:30 IST (03:00 UTC)
+    - cron: '39 20 * * *'   # 20:39 UTC = 02:09 IST
   workflow_dispatch:
 
 permissions:
